@@ -1,0 +1,95 @@
+# ça serait bien un robot qui range ma chambre... 
+c'est la réponse que m'a retourné mon  fils de huit ans , un jour ou je lui demandait de ranger sa chambre...
+
+je comprenais son souhait et je le partageais. J'aimerais bien moi aussi avoir une maison toujours propre , m'abstenir de la  corvée de ménage le samedi matin, passer plus de temps avec mes enfants
+
+Dois-je attendre 10 ou 20 ans pour que cela soit? ou bien puis-je faire avancer les choses?
+
+un robot qui range les petites voitures, qui débarrasse la table.
+..
+
+Passionné d'informatique je pensais tout de suite aux [cartes électroniques Arduino](http://www.arduino.cc/)qui permettent la programmation de moteurs depuis un ordinateur.
+
+Possédant parallèlement un téléphone sous [Android](http://www.android.com/) j' élaborais un plan. 
+Dans l'idéal il suffirait de parler a son téléphone, de lui dire "range les petites voitures". Celui-ci se connecterait au réseau wifi de la maison, transmettrait l'information au robot fabriqué a partir de la carte Arduino elle aussi connectée au wifi et le robot exécuterait la tache.
+
+# Et le robot me direz-vous?
+le robot devra pouvoir se déplacer, trouver les voitures, les attraper , les transporter et les ranger . Chez nous les petites voitures se rangent dans un caisse à petites voitures, une caisse Ikea en plastique qui elle même a sa place dans le placard de la chambre des garçons.
+
+En farfouillant sur internet a la recherche d'un robot idéal, on découvre plusieurs pistes comme le [robot NAO](http://www.aldebaran-robotics.com/fr/), robot de loisirs programmable, un peu cher pour une petite bourse. Alors apparaissent des d'autres pistes comme les [sites "DIY"](https://www.google.fr/search?q=robot+diy) (Do it yourself) ou l'on trouve des tutoriaux pour créer soit même son robot avec souvent la carte Arduino comme base de départ.
+
+Mais pour créer son robot, d'abord faut-il savoir exactement ce qu'on va lui demander.
+Ranger les petites voitures, oui... mais un robot qui n'aurait qu'une seule fonctionnalité, celle de ranger les petites voitures serait- il bien utile? la réponse est non...
+Comme  décrit précédemment, j'aimerais bien aussi en profiter, moi de ce robot, lui donner ou lui demander quelque tache peu intéressante. Et si je pouvais  lui  demander de mettre et débarrasser la table, faire les lessives, plier le linge  et le ranger ( nous sommes 6 a la maison dont la moitié n'a pas encore 10 ans) il deviendrait déjà plus utile. En y regardant de plus près, les corvées de mon fils et les miennes ne sont pas si éloignées les uns des autres. En effet, dans les deux cas, il est question de prendre un objet et de le déplacer, de le mettre à la bonne place, les petites voitures dans leur caisse, les couverts sur la table puis au lave-vaisselle , le linge dans la machine, puis au sèche-linge (ou sur l'étendeur) puis dans le placard de la personne propriétaire du vêtement( en ayant pris soin de l'avoir plié) ... et tout ça pendant que moi je suis au bureau ou que j'en profite pour prendre du bon temps.
+Hou là ! Ça se complique... Le robot capable de faire tout ça serait bien compliqué a réaliser, et a programmer, très cher et certainement peu adaptable aux nouvelles situations .
+Autre problème de taille, j'habite une maison sur deux niveaux, et d'après les vidéos que j'ai pu croiser sur internet, les robots qui montent  les marches semblent pour l'instant encombrant et assez patauds. Bien que j'ai espoir que les choses évoluent et qu'ils deviennent moins gauches, ça m'embetterait de devoir être bloqué dans l'escalier et: d'attendre que le robot soit passé. D'autant que l'escalier n'est pas rectiligne mais forme un angle droit sur les 5 ou 6 marches du bas. Manquerait plus que le robot  tombe et blesse quelqu'un. 
+
+La sécurité avant tout. Le robot devra donc en plus avoir comme priorité, et avant tout autre tache de s'assurer qu'il ne fait courir aucun risque , ni aux personnes ni aux animaux ni aux biens se trouvant dans son environnement. 
+
+A ce stade, il convient de définir le concept d'environnement. Dans les exemples précités , l'environnement se trouve être la maison, dans la limite de la couverture wifi. Il faudra en plus, que le robot soit informé des limites de son environnement pour éviter qu'il n'en sorte et ne se perde.
+
+Qui voudrait d'un robot dangereux, complexe, encombrant et peu adaptable ? Moi non, alors le souhait de mon fils et mon rêve ne seraient-ils qu' utopies? Devrons-nous toujours nous charger des corvées interminables? Devons-nous attendre 30 ans que des robots complexes et performants soient créés? S'adapteront-ils alors facilement à nos besoins ou devons nous chercher une autre solution ? 
+
+Nous voilà face à un gros problème, mais que fait-on en programmation  lorsque l'on se retrouve confronté à un gros problème ? On tente de le découper en plusieurs petits problèmes, qui devraient logiquement être plus faciles a résoudre . Alors pourquoi ne pas faire de même avec notre robot? Le couper ou plutôt l'imaginer comme un combinaison de plusieurs petits robots, des  modules robotiques qui communiqueraient les uns avec les autres, qui s'entraideraient?
+
+L'un de ces modules communiquant est déjà tout trouvé, c'est mon téléphone portable, c'est grâce a lui
+que je pourrais transmettre mes demandes au système et recevoir des informations de celui-ci en retour via le réseau wifi.
+ Grâce au logiciel de  reconnaissance  vocale présent dans mon  téléphone, je peux parler dans mon téléphone pour transmettre une instruction, celle-ci est transformée en texte.   Dans l'autre sens la synthèse vocale qui transforme du texte ( des messages d'erreur par exemple) en message audible devrait pouvoir me transmettre des informations du système. 
+
+Une bonne analyse de l'instruction d'origine transformée en texte devrait permettre l'extraction des données essentielles et leur interprétation afin de les transmettre au système. 
+
+L'utilisation du système doit être très simple. Je parle dans mon téléphone pour donner une instruction et celui-ci m'informe quand la tache est terminée ou si le système n'a pas pu l'effectuer en m'indiquant la raison.
+
+21/01/13 . 1h34
+Le téléphone serait donc notre premiere interface d'entrée du système . Il faut pouvoir également inter-agir avec le système depuis un ordinateur personnel ou depuis une tablette .
+
+Côté robot, en plus des robots a base d'Arduino précédemment cités ( sur les sites diy) de nouveaux projets semblent faire surface tel le robot  Pob  conçu et fabriqué par la société Pob-Technologie à Villeurbanne,  qui pourrait être un bon départ. Pob est un petit robot muni d'un bras articulé, d'un module wifi et d'une caméra, capable d'attrapper une petite bouteille d'eau, de se déplacer et d'arroser une plante. Il devrait également être capable d'attraper les petites voitures de mon fils et de les déposer dans la caisse plastique à condition de lui transmettre les bonnes instructions. Pob est un robot modulaire. On peut en fonction des besoin lui ajouter des capteurs de distance. Pob semble être un pas vers la démocratisation de la robotique. 
+
+En partant de ce premier constat et du principe que le robot Pob est modulable, que d'autres idées de robot  avec d'autres fonctionnalités peuvent émerger, on peut définir plus précisément le coeur du système dont il est ici question.
+
+Reprenons notre premier cas d'utilisation, celui du rangement des petites voitures. L'interface utilisateur doit être la plus simple possible pour demander au systeme d'executer une tache. On peut donc enregistrer une instructuction vocale, transformée en texte ou bien saisir le texte directement dans un formulaire. On peut également utiliser une interface avec des boutons.  Mais l'entrée la plus utile serait encore la prise de photo .
+
+Prendre une photo pour transmettre une instruction au système. 
+Il suffirait de prendre une photo des petites voitures éparpillées dans la chambre ou de la table pour demander aux robots de ranger les petites voitures. L'idée ici est de faire en sorte que le système analyse la photo prise et la compare à l'environnement connu.
+ Comment  comparer cette photo avec l'environnement  ?
+Il existe plusieurs librairies (sous partie d'un programme) qui sont élaborées pour la vision par ordinateur (Computer Vision). OpenCv est celle sur laquelle je me suis le plus penché. Parmi les nombreuses fonctions d'OpenCv, trois peuvent nous être utiles ici :
+- la fonction panorama ou stitching
+- la fonction de correspondance ou matching
+- et la fonction de différence entre deux images. 
+
+- la fonction panorama (stitching)  nous permet de créer un panorama d'une partie de l'environnement . 
+Le panorama ici doit etre vu comme un photo à 360°… voir l'exemple de " Robot View"  sur Play (Google Store).
+( Voir aussi la vision d'un cheval (340°))
+L'environnement global étant dans notre exemple la maison, on peut considérer chaque pièce comme un sous environnement. Dans chaque pièce, un meuble, un placard, un caisse en plastique peuvent également être chacun considéré comme un environnement différent. 
+le robot devra donc avoir en mémoire ou avoir accès à un panorama de la chambre rangée. 
+le fait de prendre une photo des petites voitures sur le parquet conduira a la comparaison de celle ci et à son identification . Je prend une photo et le système la compare aux panoramas désignés comme représentant des pièces de la maison . Dans notre cas, le système devrait trouver grace a la fonction matching d'OpenCv, une grande probabilité pour que la photo prise corresponde au plancher de la chambre des garçons. Si la photo n'avait pas été trouvée parmi les panoramas représentant les pièces,  elle aurait eté comparée avec les panoramas des sous environnements de chaque pièce ( bureau, placard,boite...)
+Une fois le matching ( reconnaissance) de la photo par rapport à l'environnement effectué, la fonction différence intervient. Elle compare deux photos et en extrait les différences. Dans notre exemple les différences correspondront aux objets que l'on demande a notre système de ranger. 
+
+On peut de cette manière guider un robot en lui indiquant l'objet qu'il faudra déplacer. De ce fait on peut décomposer une instruction en 4 parties : un verbe, un objet, une origine, et une destination.
+
+Intervient alors la notion d'apprentissage du robot. 
+Au départ le robot ne sait pas a quoi correspondent les différences entre la photo prise et le panorama de la chambre rangée. Il a juste identifié la photo comme faisant partie de la chambre des garçons et a repéré des différences. Une autre fonction de la Librairie OpenCv intervient alors la reconnaissance d'objet( object détection) . Cette fonction accompagnée de la fonction haair-trainning (apprentissage) permettent de classifier les objets . Il suffira donc de s'arranger pour que le robot confronté a une différence entre deux photos puisse identifier la nature de l'objet concerné. Il consultera ensuite une base de données ou sont stockées les caractéristiques de chaque type d'objet . Le nombre d'objet dans une maison étant important mais  limité , on peut considérer que la base de données des objets d'un maison sera construite progressivement , un peu comme l'apprentissage chez les jeunes enfants . Lorsque le robot rencontrera un objet qui n'est pas dans la base de données il pourra le comparer au objets existants, demander des précisions sur la nature de l'objet, son nom, ainsi que l'endroit ou plutôt l'environnement dans lequel cet objet doit être rangé. Dans notre exemple l'utilisateur indiquera une seule fois que ce que le système a trouvé comme différence entre la photo et le parquet de la chambre correspond a des petites voitures qu'il conviendrait de ranger dans l'environnement boite en plastique prévue a cet effet, cette même boite trouvant sa place dans l'environnement placard de droite , lui même sous environnement de l'environnement placard situé dans l'environnement chambre des garçons, elle même faisant partie de l'environnement maison. 
+Nous avons de cette manière informé le système de notre instruction :
+- objet: les petites voitures
+- origine: le parquet de la chambre des garçons
+- destination : la caisse en plastique
+- verbe: le verbe par défaut sera ranger
+
+Grâce a la fonction de matching le robot devrait également pouvoir déterminer dans quelle pièce ou quel  environnement il se situe en comparant l'image fournie par sa caméra avec les différents panorama enregistrés.
+
+En utilisant les fonctions de collision comme celle présentes dans Processing on devrait pouvoir demander au robot de se mouvoir 
+tout en evitant de heurter d'autres objets.
+
+j'ai déjà élaboré une ébauche du système et je continue de la paufiner.
+
+Synhétiquement, le système se résume ainsi : une interface entre les habitants de la maison et les différents modules robotiques. 
+
+Modifications de  l'habitation. 
+Les contraintes liées a l'environnement sont multiples et peuvent paraitre insurmontables comme l'escalier, l'ouverture des portes du placard à voiture ou de la caisse en plastique, la hauteur de la table, l'ouverture de la machine à laver. 
+
+Mais à long terme, on peux supposer, sans trop se tromper, que le mobilier evoluera également intégrant aux aussi des modules robotiques s'approchant de la domotique en pleine croissance mais encore réservée. Lorsque les fabricants de machine à laver intègreront eux aussi un module wifi dans leur machines il sera possible de débloquer la porte ou sélectionner un programme en envoyant une instruction sur le réseau wifi. 
+Le robot chargé de la lessive pourra demander au système l'ouverture de la porte, y déposera le linge, attendra le signal que la machine transmettra  au systeme lui indiquant la fin du cycle. 
+D'une autre maniere les portes battantes des placards pourraient être transforméés en portes coulissantes . Les architectes et designers seront au fur et à mesure ammenés à intégrer ces modules robotiques utiles au quotidien de chacun, car tout le monde ( ou presque…) lave son linge, fait le ménage...
+Ils devront prévoir des emplacements où stationneront les robots mobiles en attente d'instructions, leur faire une place dans un meuble? leur réserver une pièce? En tout cas il faudra progressivement les intégrer à l'environnement lors de la conception des futurs batiments... leur prévoir un moyen de monter à l'étage pour accomplir leur tache ou imaginer un monte charge ou encore un module robotique dont la fonction serait de monter les autres robots à l'étage.
+
+28.1.13 1h34

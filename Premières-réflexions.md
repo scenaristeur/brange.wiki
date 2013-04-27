@@ -20,41 +20,49 @@ En farfouillant sur internet a la recherche d'un robot idéal, on découvre plus
 
 Mais pour créer son robot, d'abord faut-il savoir exactement ce qu'on va lui demander.
 Ranger les petites voitures, oui... mais un robot qui n'aurait qu'une seule fonctionnalité, celle de ranger les petites voitures serait- il bien utile? la réponse est non...
-Comme  décrit précédemment, j'aimerais bien aussi en profiter, moi de ce robot, lui donner ou lui demander quelque tache peu intéressante. Et si je pouvais  lui  demander de mettre et débarrasser la table, faire les lessives, plier le linge  et le ranger ( nous sommes 6 a la maison dont la moitié n'a pas encore 10 ans) il deviendrait déjà plus utile. En y regardant de plus près, les corvées de mon fils et les miennes ne sont pas si éloignées les uns des autres. En effet, dans les deux cas, il est question de prendre un objet et de le déplacer, de le mettre à la bonne place, les petites voitures dans leur caisse, les couverts sur la table puis au lave-vaisselle , le linge dans la machine, puis au sèche-linge (ou sur l'étendeur) puis dans le placard de la personne propriétaire du vêtement( en ayant pris soin de l'avoir plié) ... et tout ça pendant que moi je suis au bureau ou que j'en profite pour prendre du bon temps.
-Hou là ! Ça se complique... Le robot capable de faire tout ça serait bien compliqué a réaliser, et a programmer, très cher et certainement peu adaptable aux nouvelles situations .
-Autre problème de taille, j'habite une maison sur deux niveaux, et d'après les vidéos que j'ai pu croiser sur internet, les robots qui montent  les marches semblent pour l'instant encombrant et assez patauds. Bien que j'ai espoir que les choses évoluent et qu'ils deviennent moins gauches, ça m'embetterait de devoir être bloqué dans l'escalier et: d'attendre que le robot soit passé. D'autant que l'escalier n'est pas rectiligne mais forme un angle droit sur les 5 ou 6 marches du bas. Manquerait plus que le robot  tombe et blesse quelqu'un. 
 
-La sécurité avant tout. Le robot devra donc en plus avoir comme priorité, et avant tout autre tache de s'assurer qu'il ne fait courir aucun risque , ni aux personnes ni aux animaux ni aux biens se trouvant dans son environnement. 
+Comme  décrit précédemment, j'aimerais bien aussi en profiter, moi de ce robot, lui donner ou lui demander quelque tache peu intéressante. Et si je pouvais  lui  demander de mettre et débarrasser la table, faire les lessives, plier le linge  et le ranger ( nous sommes 6 a la maison dont la moitié n'a pas encore 10 ans) il deviendrait déjà plus utile.
 
-A ce stade, il convient de définir le concept d'environnement. Dans les exemples précités , l'environnement se trouve être la maison, dans la limite de la couverture wifi. Il faudra en plus, que le robot soit informé des limites de son environnement pour éviter qu'il n'en sorte et ne se perde.
+ En y regardant de plus près, les corvées de mon fils et les miennes ne sont pas si éloignées les uns des autres. En effet, dans les deux cas, il est question de prendre un objet et de le déplacer, de le mettre à la bonne place, les petites voitures dans leur caisse, les couverts sur la table puis au lave-vaisselle , le linge dans la machine, puis au sèche-linge (ou sur l'étendeur) puis dans le placard de la personne propriétaire du vêtement (en ayant pris soin de l'avoir plié)...
+et tout ça pendant que moi je suis au bureau ou que j'en profite pour prendre du bon temps.
 
-Qui voudrait d'un robot dangereux, complexe, encombrant et peu adaptable ? Moi non, alors le souhait de mon fils et mon rêve ne seraient-ils qu' utopies? Devrons-nous toujours nous charger des corvées interminables? Devons-nous attendre 30 ans que des robots complexes et performants soient créés? S'adapteront-ils alors facilement à nos besoins ou devons nous chercher une autre solution ? 
+# Hou là ! Ça se complique... 
+Le robot capable de faire tout ça serait bien compliqué a réaliser, et a programmer, très cher et certainement peu adaptable aux nouvelles situations .
+Autre problème de taille, j'habite une maison sur deux niveaux, et d'après les vidéos que j'ai pu croiser sur internet, les robots qui montent  les marches semblent pour l'instant encombrant et assez patauds. Bien que j'ai espoir que les choses évoluent et qu'ils deviennent moins gauches, ça m'embêterait de devoir être bloqué dans l'escalier et d'attendre que le robot soit passé. D'autant que l'escalier n'est pas rectiligne mais forme un angle droit sur les 5 ou 6 marches du bas. Manquerait plus que le robot  tombe et blesse quelqu'un. 
 
-Nous voilà face à un gros problème, mais que fait-on en programmation  lorsque l'on se retrouve confronté à un gros problème ? On tente de le découper en plusieurs petits problèmes, qui devraient logiquement être plus faciles a résoudre . Alors pourquoi ne pas faire de même avec notre robot? Le couper ou plutôt l'imaginer comme un combinaison de plusieurs petits robots, des  modules robotiques qui communiqueraient les uns avec les autres, qui s'entraideraient?
+# La sécurité avant tout. 
+Le robot devra donc en plus avoir comme priorité, et avant tout autre tache de s'assurer qu'il ne fait courir aucun risque, ni aux personnes ni aux animaux ni aux biens se trouvant dans son environnement. 
+
+A ce stade, il convient de définir le concept d'environnement. Dans les exemples précités, l'environnement se trouve être la maison, dans la limite de la couverture wifi. Il faudra en plus, que le robot soit informé des limites de son environnement pour éviter qu'il n'en sorte et ne se perde.
+
+Qui voudrait d'un robot dangereux, complexe, encombrant et peu adaptable ? Moi non, alors le souhait de mon fils et mon rêve ne seraient-ils qu'utopies? Devrons-nous toujours nous charger des corvées interminables? Devons-nous attendre 30 ans que des robots complexes et performants soient créés? S'adapteront-ils alors facilement à nos besoins ou devons nous chercher une autre solution ? 
+
+# Nous voilà face à un gros problème,
+ mais que fait-on en programmation  lorsque l'on se retrouve confronté à un gros problème ? On tente de le découper en plusieurs petits problèmes, qui devraient logiquement être plus faciles a résoudre . Alors pourquoi ne pas faire de même avec notre robot? Le couper ou plutôt l'imaginer comme un combinaison de plusieurs petits robots, des  modules robotiques qui communiqueraient les uns avec les autres, qui s'entraideraient?
 
 L'un de ces modules communiquant est déjà tout trouvé, c'est mon téléphone portable, c'est grâce a lui
 que je pourrais transmettre mes demandes au système et recevoir des informations de celui-ci en retour via le réseau wifi.
- Grâce au logiciel de  reconnaissance  vocale présent dans mon  téléphone, je peux parler dans mon téléphone pour transmettre une instruction, celle-ci est transformée en texte.   Dans l'autre sens la synthèse vocale qui transforme du texte ( des messages d'erreur par exemple) en message audible devrait pouvoir me transmettre des informations du système. 
+ Grâce au logiciel de  [reconnaissance vocale](http://developer.android.com/reference/android/speech/RecognizerIntent.html) présent dans mon  téléphone, je peux parler dans mon téléphone pour transmettre une instruction, celle-ci est transformée en texte.   Dans l'autre sens [synthèse vocale](http://developer.android.com/reference/android/speech/tts/package-summary.html) qui transforme du texte ( des messages d'erreur par exemple) en message audible devrait pouvoir me transmettre des informations depuis le système. 
 
 Une bonne analyse de l'instruction d'origine transformée en texte devrait permettre l'extraction des données essentielles et leur interprétation afin de les transmettre au système. 
 
-L'utilisation du système doit être très simple. Je parle dans mon téléphone pour donner une instruction et celui-ci m'informe quand la tache est terminée ou si le système n'a pas pu l'effectuer en m'indiquant la raison.
+L'utilisation du système doit être très simple. Je parle dans mon téléphone pour donner une instruction et celui-ci m'informe quand la tache est terminée ou si le système n'a pas pu l'effectuer en m'indiquant la raison. Elle doit pouvoir être utilisable par un enfant.
 
 21/01/13 . 1h34
 Le téléphone serait donc notre premiere interface d'entrée du système . Il faut pouvoir également inter-agir avec le système depuis un ordinateur personnel ou depuis une tablette .
 
-Côté robot, en plus des robots a base d'Arduino précédemment cités ( sur les sites diy) de nouveaux projets semblent faire surface tel le robot  Pob  conçu et fabriqué par la société Pob-Technologie à Villeurbanne,  qui pourrait être un bon départ. Pob est un petit robot muni d'un bras articulé, d'un module wifi et d'une caméra, capable d'attrapper une petite bouteille d'eau, de se déplacer et d'arroser une plante. Il devrait également être capable d'attraper les petites voitures de mon fils et de les déposer dans la caisse plastique à condition de lui transmettre les bonnes instructions. Pob est un robot modulaire. On peut en fonction des besoin lui ajouter des capteurs de distance. Pob semble être un pas vers la démocratisation de la robotique. 
+Côté robot, en plus des robots a base d'Arduino précédemment cités (sur les sites diy) de nouveaux projets semblent faire surface tel le robot [Pob  conçu et fabriqué par la société Pob-Technologie à Villeurbanne](http://www.pob-tech.com/fr/robots/pob-technology/pob-robotics-suite/),  qui pourrait être un bon départ. Pob est un petit robot muni d'un bras articulé, d'un module wifi et d'une caméra, capable d'attraper une petite bouteille d'eau, de se déplacer et d'arroser une plante. Il devrait également être capable d'attraper les petites voitures de mon fils et de les déposer dans la caisse plastique à condition de lui transmettre les bonnes instructions. Pob est un robot modulaire. On peut en fonction des besoin lui ajouter des capteurs de distance. Pob semble être un pas vers la démocratisation de la robotique. 
 
 En partant de ce premier constat et du principe que le robot Pob est modulable, que d'autres idées de robot  avec d'autres fonctionnalités peuvent émerger, on peut définir plus précisément le coeur du système dont il est ici question.
 
-Reprenons notre premier cas d'utilisation, celui du rangement des petites voitures. L'interface utilisateur doit être la plus simple possible pour demander au systeme d'executer une tache. On peut donc enregistrer une instructuction vocale, transformée en texte ou bien saisir le texte directement dans un formulaire. On peut également utiliser une interface avec des boutons.  Mais l'entrée la plus utile serait encore la prise de photo .
+# Reprenons notre premier cas d'utilisation, celui du rangement des petites voitures. L'interface utilisateur doit être la plus simple possible pour demander au système d'exécuter une tache. On peut donc enregistrer une instruction vocale, transformée en texte ou bien saisir le texte directement dans un formulaire. On peut également utiliser une interface avec des boutons.  Mais l'entrée la plus utile serait encore la prise de photo .
 
-Prendre une photo pour transmettre une instruction au système. 
+# Prendre une photo pour transmettre une instruction au système. 
 Il suffirait de prendre une photo des petites voitures éparpillées dans la chambre ou de la table pour demander aux robots de ranger les petites voitures. L'idée ici est de faire en sorte que le système analyse la photo prise et la compare à l'environnement connu.
- Comment  comparer cette photo avec l'environnement  ?
-Il existe plusieurs librairies (sous partie d'un programme) qui sont élaborées pour la vision par ordinateur (Computer Vision). OpenCv est celle sur laquelle je me suis le plus penché. Parmi les nombreuses fonctions d'OpenCv, trois peuvent nous être utiles ici :
-- la fonction panorama ou stitching
-- la fonction de correspondance ou matching
+#  Comment  comparer cette photo avec l'environnement  ?
+Il existe plusieurs librairies (sous partie d'un programme) qui sont élaborées pour la vision par ordinateur (Computer Vision). [Opencv](http://opencv.org/) est celle sur laquelle je me suis le plus penché. Parmi les nombreuses fonctions d'OpenCv, trois peuvent nous être utiles ici :
+- la fonction panorama ou stitching [https://www.google.fr/search?q=opencv+panorama](https://www.google.fr/search?q=opencv+panorama)
+- la fonction de correspondance ou matching [https://www.google.fr/search?q=opencv+template+matching](https://www.google.fr/search?q=opencv+template+matching) ou [http://profs.etsmtl.ca/lduong/cours/mti880/tutoriel/index.html](http://profs.etsmtl.ca/lduong/cours/mti880/tutoriel/index.html)
 - et la fonction de différence entre deux images. 
 
 - la fonction panorama (stitching)  nous permet de créer un panorama d'une partie de l'environnement . 

@@ -26,6 +26,12 @@ est-ce le serveur qui gère le système ?  ou un agent du système qui gère le 
 Selon la philisophie de Janus, des agents-boundary (limites) pourraient faire l'interface entre le site web et les autres agents
 
 
+# Janus et Android
+Il semblerait que l'on puisse embarquer des agents Janus sur Android. ça c'est bien !!!
+
 --> Approfondir l'outil Janus
+
+
+
 
 [Retour à l'accueil du wiki](https://github.com/scenaristeur/brange/wiki)

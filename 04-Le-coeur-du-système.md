@@ -28,3 +28,4 @@ Selon la philisophie de Janus, des agents-boundary (limites) pourraient faire l'
 
 --> Approfondir l'outil Janus
 
+[Retour à l'accueil du wiki](https://github.com/scenaristeur/brange/wiki)

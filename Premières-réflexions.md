@@ -97,19 +97,27 @@ Nous avons de cette manière informé le système de notre instruction :
 
 Grâce a la fonction de matching le robot devrait également pouvoir déterminer dans quelle pièce ou quel  environnement il se situe en comparant l'image fournie par sa caméra avec les différents panorama enregistrés.
 
-En utilisant les fonctions de collision comme celle présentes dans Processing on devrait pouvoir demander au robot de se mouvoir 
+En utilisant les fonctions de collision comme celle présentes dans Processing on devrait pouvoir demander au robot de se mouvoir [http://www.openprocessing.org/search/?q=colision](http://www.openprocessing.org/search/?q=colision)
 tout en évitant de heurter d'autres objets.
+Celui-là, notamment, où il est question d'agents [http://www.openprocessing.org/sketch/82295](http://www.openprocessing.org/sketch/82295)
 
 j'ai déjà élaboré une ébauche du système et je continue de la paufiner.
 
-Synhétiquement, le système se résume ainsi : une interface entre les habitants de la maison et les différents modules robotiques. 
 
+Synthétiquement, le système se résume ainsi : une interface entre les habitants de la maison et les différents modules robotiques. 
+
+# Perspectives
 Modifications de  l'habitation. 
-Les contraintes liées a l'environnement sont multiples et peuvent paraitre insurmontables comme l'escalier, l'ouverture des portes du placard à voiture ou de la caisse en plastique, la hauteur de la table, l'ouverture de la machine à laver. 
+Les contraintes liées a l'environnement sont multiples et peuvent paraître insurmontables comme l'escalier, l'ouverture des portes du placard à voiture ou de la caisse en plastique, la hauteur de la table, l'ouverture de la machine à laver. 
 
-Mais à long terme, on peux supposer, sans trop se tromper, que le mobilier evoluera également intégrant aux aussi des modules robotiques s'approchant de la domotique en pleine croissance mais encore réservée. Lorsque les fabricants de machine à laver intègreront eux aussi un module wifi dans leur machines il sera possible de débloquer la porte ou sélectionner un programme en envoyant une instruction sur le réseau wifi. 
-Le robot chargé de la lessive pourra demander au système l'ouverture de la porte, y déposera le linge, attendra le signal que la machine transmettra  au systeme lui indiquant la fin du cycle. 
-D'une autre maniere les portes battantes des placards pourraient être transforméés en portes coulissantes . Les architectes et designers seront au fur et à mesure ammenés à intégrer ces modules robotiques utiles au quotidien de chacun, car tout le monde ( ou presque…) lave son linge, fait le ménage...
-Ils devront prévoir des emplacements où stationneront les robots mobiles en attente d'instructions, leur faire une place dans un meuble? leur réserver une pièce? En tout cas il faudra progressivement les intégrer à l'environnement lors de la conception des futurs batiments... leur prévoir un moyen de monter à l'étage pour accomplir leur tache ou imaginer un monte charge ou encore un module robotique dont la fonction serait de monter les autres robots à l'étage.
+Mais à long terme, on peux supposer, sans trop se tromper, que le mobilier évoluera également intégrant aussi des modules robotiques s'approchant de la domotique en pleine croissance mais encore réservée. 
+
+Lorsque les fabricants de machine à laver intégreront eux aussi un module wifi (ou CPL) dans leur machines il sera possible de débloquer la porte ou sélectionner un programme en envoyant une instruction sur le réseau wifi ou depuis internet.
+
+Le robot chargé de la lessive pourra demander au système l'ouverture de la porte, y déposera le linge, attendra le signal que la machine transmettra  au système lui indiquant la fin du cycle. 
+D'une autre manière les portes battantes des placards pourraient être transformées en portes coulissantes . 
+
+Les architectes et designers seront au fur et à mesure amenés à intégrer ces modules robotiques utiles au quotidien de chacun, car tout le monde ( ou presque…) lave son linge, fait le ménage...
+Ils devront prévoir des emplacements où stationneront les robots mobiles en attente d'instructions, leur faire une place dans un meuble? leur réserver une pièce? En tout cas il faudra progressivement les intégrer à l'environnement lors de la conception des futurs bâtiments... leur prévoir un moyen de monter à l'étage pour accomplir leur tache ou imaginer un monte charge ou encore un module robotique dont la fonction serait de monter les autres robots à l'étage.
 
 28.1.13 1h34

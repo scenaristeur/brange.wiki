@@ -11,7 +11,7 @@ Dois-je attendre 10 ou 20 ans pour que cela soit? ou bien puis-je faire avancer 
 un robot qui range les petites voitures, qui débarrasse la table.
 ..
 
-Passionné d'informatique je pensais tout de suite aux [cartes électroniques Arduino](http://www.arduino.cc/)qui permettent la programmation de moteurs depuis un ordinateur.
+Passionné d'informatique je pensais tout de suite aux [cartes électroniques Arduino](http://www.arduino.cc/) qui permettent la programmation de moteurs depuis un ordinateur.
 
 Possédant parallèlement un téléphone sous [Android](http://www.android.com/) j' élaborais un plan. 
 Dans l'idéal il suffirait de parler a son téléphone, de lui dire "range les petites voitures". Celui-ci se connecterait au réseau wifi de la maison, transmettrait l'information au robot fabriqué a partir de la carte Arduino elle aussi connectée au wifi et le robot exécuterait la tache.

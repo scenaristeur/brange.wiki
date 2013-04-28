@@ -125,3 +125,5 @@ Les architectes et designers seront au fur et à mesure amenés à intégrer ces
 Ils devront prévoir des emplacements où stationneront les robots mobiles en attente d'instructions, leur faire une place dans un meuble? leur réserver une pièce? En tout cas il faudra progressivement les intégrer à l'environnement lors de la conception des futurs bâtiments... leur prévoir un moyen de monter à l'étage pour accomplir leur tache ou imaginer un monte charge ou encore un module robotique dont la fonction serait de monter les autres robots à l'étage.
 
 28.1.13 1h34
+
+Lire la suite : [Premiers Tests](https://github.com/scenaristeur/brange/wiki/02---Premiers-tests)

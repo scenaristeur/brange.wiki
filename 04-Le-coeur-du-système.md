@@ -1,1 +1,13 @@
 04 Le Coeur du système
+
+J'avais pensé au départ à un système qui s'installerait sur la box de la maison, j'avais vu qu'il était possible de hacker une neufbox, j'étais partie sur une architecture orientée objet, puis orientée services, mais après plusieurs lectures la tendance serait d'utiliser un système multi-agents (sma, mas(en anglais), et même hmas !). 
+
+# Mais qu'est-ce que c'est ?
+
+Un système multi-agents est constitué d'agents autonomes [http://fr.wikipedia.org/wiki/Syst%C3%A8me_multi-agents](http://fr.wikipedia.org/wiki/Syst%C3%A8me_multi-agents)
+
+voir de [holons](http://fr.wikipedia.org/wiki/Holon_(philosophie)#Holons_dans_les_syst.C3.A8mes_multi-agents)
+
+Après m'être penché sur Madkit ou sur [Spade (système multi-agent sous python)](https://github.com/javipalanca/spade) ou d'autres solutions multi-agents sous Ruby, je suis tombé il y a peu sur le [Janus, un système HMAS](http://www.janus-project.org/Home). Dans Janus les agents peuvent être constitués d'autres agents, comme un robot modulaire peut-être composé de plusieurs modules.
+
+

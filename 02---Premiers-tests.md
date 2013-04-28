@@ -6,3 +6,5 @@ il est disponible à cette adresse [dans le répertoire android](https://github.
 
 
 Bon ok, c'est pas terrible, tous les menus ne fonctionnent pas, mais c'était un premier jet.
+
+Je me suis ensuite dit qu'un robot devrait pouvoir appréhender son environnement ainsi que les objets, j'ai lu pas de documentation technique labellisée "Computer Vision", la librairie Opencv semble être une bonne mine de fonctions. Une bonne source d'inspiration peut-être trouvée sur [Mon club Elec](http://www.mon-club-elec.fr/pmwiki_mon_club_elec/pmwiki.php)

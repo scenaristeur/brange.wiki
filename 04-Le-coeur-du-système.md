@@ -16,7 +16,7 @@ avec [Aspecs: an Agent-Oriented Software Process for Engineering Complex Systems
 
 J'ai donc testé Janus, j'en ai profité pour le tester sur [Heroku](https://www.heroku.com/)
 
-Ca donne pour l'instant une petite appli qui crée deux agents et le affiche dans une page web [http://acrange.herokuapp.com/hello](http://acrange.herokuapp.com/hello), en effectuant le lancement de ces agents dans la page du serveur Jetty. ( un squelette Jetty est fourni avec Heroku)
+Ca donne pour l'instant une petite appli qui crée deux agents et le affiche dans une page web [http://acrange.herokuapp.com/hello](http://acrange.herokuapp.com/hello), en effectuant le lancement de ces agents dans la page du serveur [Jetty](http://fr.wikipedia.org/wiki/Jetty). ( un squelette Jetty est fourni avec Heroku)
 
 j'ai également testé avec Play !, (un autre squelette fourni avec Heroku) mais pour l'instant, c'est pas concluant, Jetty semble à la première approche statique, alors que [Play!](http://www.playframework.com/) semble offrir d'autre possibilités . 
 Ce serveur Jetty (ou Play!) serait une interface de plus pour gérer le système.

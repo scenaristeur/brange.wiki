@@ -10,6 +10,8 @@ voir de [holons](http://fr.wikipedia.org/wiki/Holon_(philosophie)#Holons_dans_le
 
 Après m'être penché sur Madkit ou sur [Spade (système multi-agent sous python)](https://github.com/javipalanca/spade) ou d'autres solutions multi-agents sous Ruby, je suis tombé il y a peu sur le [Janus, un système HMAS](http://www.janus-project.org/Home). Dans Janus les agents peuvent être constitués d'autres agents, comme un robot modulaire peut-être composé de plusieurs modules.
 
-Pour développer le système la référence devient alors l'architecture [Aspecs](http://www.aspecs.org/Home)
+Pour développer le système, la référence devient alors l'architecture [Aspecs](http://www.aspecs.org/Home)
+
+avec [Aspecs: an Agent-Oriented Software Process for Engineering Complex Systems - How to Design Agent Societies Under a Holonic Perspective](http://www.aspecs.org/images/Jaamas10.pdf)
 
 

@@ -102,6 +102,7 @@ Grâce a la fonction de matching le robot devrait également pouvoir déterminer
 
 En utilisant les fonctions de collision comme celle présentes dans Processing on devrait pouvoir demander au robot de se mouvoir [http://www.openprocessing.org/search/?q=colision](http://www.openprocessing.org/search/?q=colision)
 tout en évitant de heurter d'autres objets.
+voir aussi : [Un robot qui évite les obstacles](http://www.robot-maker.com/index.php?/tutorials/article/10-roby/)
 Celui-là, notamment, où il est question d'agents [http://www.openprocessing.org/sketch/82295](http://www.openprocessing.org/sketch/82295)
 
 j'ai déjà élaboré une ébauche du système et je continue de la paufiner.

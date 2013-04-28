@@ -13,3 +13,6 @@ Tout contributeur est le bienvenu.
 Tout idée en rapport également.
 
 Le mieux , pour en discuter, c'est certainement le Wiki <a href="https://github.com/scenaristeur/drange/wiki">https://github.com/scenaristeur/brange/wiki</a>
+
+[Premières réflexions](https://github.com/scenaristeur/brange/wiki/Premi%C3%A8res-r%C3%A9flexions)
+

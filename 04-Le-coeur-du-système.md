@@ -14,4 +14,9 @@ Pour développer le système, la référence devient alors l'architecture [Aspec
 
 avec [Aspecs: an Agent-Oriented Software Process for Engineering Complex Systems - How to Design Agent Societies Under a Holonic Perspective](http://www.aspecs.org/images/Jaamas10.pdf)
 
+J'ai donc testé Janus, j'en ai profité pour le tester sur [Heroku](https://www.heroku.com/)
+
+Ca donne pour l'instant une petite appli qui crée deux agents et le affiche dans une page web [http://acrange.herokuapp.com/hello](http://acrange.herokuapp.com/hello), en effectuant le lancement de ces agents dans la page du serveur Jetty. ( un squelette Jetty est fourni avec Heroku)
+
+
 

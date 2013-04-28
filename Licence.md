@@ -7,5 +7,9 @@ reportez vous aux pages concernées pour en savoir plus, notamment :
 OpenCV
 
 Ruboto
+
 Ruby
+
+SL4A
+
 Ruby on rails...

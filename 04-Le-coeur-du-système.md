@@ -26,5 +26,5 @@ est-ce le serveur qui gère le système ?  ou un agent du système qui gère le 
 Selon la philisophie de Janus, des agents-boundary (limites) pourraient faire l'interface entre le site web et les autres agents
 
 
-
+--> Approfondir l'outil Janus
 

@@ -16,3 +16,7 @@ Problème lors des tests de Janus en réseau, il suffirait normalement d'activer
 Il faut maintenant que je décortique la démo [Janus Chat Android](https://bitbucket.org/janus/janus/src/5a9d1a8acab36490c630a419522c9de90914ba0b/janus/janus-demos/network-demos/janus-chat?at=master) pour voir comment utiliser le réseau.
 
 [Voir le code source de Janus Project](https://bitbucket.org/janus/janus)
+
+
+A voir, possibilité également d'utiliser des agents Scripted, qui executeraient d'autre code (python, ruby)
+plus utilisation de[Janus p2p](https://bitbucket.org/lothiraldan/janus-p2p) avec [ZeroMQ](http://www.zeromq.org/) pour faciliter les communications

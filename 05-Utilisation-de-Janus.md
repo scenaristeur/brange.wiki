@@ -6,7 +6,7 @@ déjà testé :
 * un agent embarqué dans un téléphone Android voir [test Janus Android](https://github.com/scenaristeur/brange/tree/master/test%20janus%20android)
 
 Avec le système Janus on devrait être capable de concevoir un système de système multi-agents.
- Janus acceptant la connexion des agents à une autre Kernel que celui qui l'a créé.
+ Janus acceptant la connexion des agents à un autre Kernel que celui qui l'a créé.
 
 
 Ainsi, je créé des agents sur mon PC et il doivent pouvoir communiquer directement avec les agents situés sur mon téléphone, en fonction des organisations et roles définis. Il est apparement possible de définir des organisations inter-Kernel.

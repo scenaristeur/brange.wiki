@@ -32,7 +32,9 @@ Selon la philisophie de Janus, des agents-boundary (limites) pourraient faire l'
 Il semblerait que l'on puisse embarquer des agents Janus sur Android. ça c'est bien !!!
 
 --> Approfondir l'outil Janus 
-j'ai testé un agent janus sur Android ça passe . Mais  j'ai des soucis  pour activer le reseau : D'après le [tutoriel Janus](http://www.janus-project.org/Networking#OSGi_applications) pour activer le réseau, il faut rajouter un ligne contenant NetworkingKernelAgentFactory... A suivre dans [https://github.com/scenaristeur/brange/wiki/05-Utilisation-de-Janus](https://github.com/scenaristeur/brange/wiki/05-Utilisation-de-Janus) 
+j'ai testé un agent janus sur Android ça passe . voir [Test Janus Android](https://github.com/scenaristeur/brange/tree/master/test%20janus%20android) 
+
+Mais  j'ai des soucis  pour activer le reseau : D'après le [tutoriel Janus](http://www.janus-project.org/Networking#OSGi_applications) pour activer le réseau, il faut rajouter un ligne contenant NetworkingKernelAgentFactory... A suivre dans [https://github.com/scenaristeur/brange/wiki/05-Utilisation-de-Janus](https://github.com/scenaristeur/brange/wiki/05-Utilisation-de-Janus) 
 
 # Qu'est-ce qu'un MAS ou système multi-agent ?
 

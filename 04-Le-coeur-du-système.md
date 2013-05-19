@@ -16,12 +16,14 @@ avec [Aspecs: an Agent-Oriented Software Process for Engineering Complex Systems
 
 J'ai donc testé Janus, j'en ai profité pour le tester sur [Heroku](https://www.heroku.com/)
 
-Ca donne pour l'instant une petite appli qui crée deux agents et le affiche dans une page web [http://acrange.herokuapp.com/hello](http://acrange.herokuapp.com/hello), en effectuant le lancement de ces agents dans la page du serveur [Jetty](http://fr.wikipedia.org/wiki/Jetty). ( un squelette Jetty est fourni avec Heroku)
+Ca donne pour l'instant une petite appli qui crée deux agents et le affiche dans une page web [http://acrange.herokuapp.com/hel
+lo](http://acrange.herokuapp.com/hello), en effectuant le lanmet de ces agents dans la page du serveur [Jet
+ty](http://fr.wikipedia.org/wiki/Jetty). ( un squelette Jetty est fourni avec Heroku)
 
 j'ai également testé avec Play !, (un autre squelette fourni avec Heroku) mais pour l'instant, c'est pas concluant, Jetty semble à la première approche statique, alors que [Play!](http://www.playframework.com/) semble offrir d'autre possibilités . 
 Ce serveur Jetty (ou Play!) serait une interface de plus pour gérer le système.
 
-# Mais ça le dilemne de la poule et de l'oeuf : 
+# Mais ça c'est le dilemne de la poule et de l'oeuf : 
 est-ce le serveur qui gère le système ?  ou un agent du système qui gère le serveur???
 Selon la philisophie de Janus, des agents-boundary (limites) pourraient faire l'interface entre le site web et les autres agents
 
@@ -29,7 +31,8 @@ Selon la philisophie de Janus, des agents-boundary (limites) pourraient faire l'
 # Janus et Android
 Il semblerait que l'on puisse embarquer des agents Janus sur Android. ça c'est bien !!!
 
---> Approfondir l'outil Janus
+--> Approfondir l'outil Janus 
+j'ai testé un agent janus sur Android ça passe . mais  j'ai des soucis  pour activer ke reseau
 
 # Qu'est-ce qu'un MAS ou système multi-agent ?
 

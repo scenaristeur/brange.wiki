@@ -19,4 +19,4 @@ Il faut maintenant que je décortique la démo [Janus Chat Android](https://bitb
 
 
 A voir, possibilité également d'utiliser des agents Scripted, qui executeraient d'autre code (python, ruby)
-plus utilisation de[Janus p2p](https://bitbucket.org/lothiraldan/janus-p2p) avec [ZeroMQ](http://www.zeromq.org/) pour faciliter les communications
+plus utilisation de [Janus p2p](https://bitbucket.org/lothiraldan/janus-p2p) avec [ZeroMQ](http://www.zeromq.org/) pour faciliter les communications

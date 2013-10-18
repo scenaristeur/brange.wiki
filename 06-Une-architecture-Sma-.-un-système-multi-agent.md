@@ -1,0 +1,3 @@
+Chaque élément du projet doit être considéré comme un agent.
+
+l'environnement, une idée, un concept, un robot, un smartphone, un utilisateur, ...

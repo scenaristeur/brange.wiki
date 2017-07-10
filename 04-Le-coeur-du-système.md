@@ -63,8 +63,4 @@ agents, such as: perceiving, transforming and
 manipulation of objects. LoU is a set of, socalled, laws of the universe, which are 
 common for the environment E.
 
-
-
-
-
-[Retour à l'accueil du wiki](https://github.com/scenaristeur/brange/wiki)
+[Utilisation de Janus](https://github.com/scenaristeur/brange/wiki/05-Utilisation-de-Janus)

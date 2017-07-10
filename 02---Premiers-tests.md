@@ -7,3 +7,5 @@ il est disponible à cette adresse [dans le répertoire android](https://github.
 
 Bon ok, c'est pas terrible, tous les menus ne fonctionnent pas, mais c'était un premier jet.
 
+Passons à la [Vision par Ordinateur](https://github.com/scenaristeur/brange/wiki/03-Computer-Vision)
+

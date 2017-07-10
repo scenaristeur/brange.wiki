@@ -1,6 +1,6 @@
 04 Le Coeur du système
 
-J'avais pensé au départ à un système qui s'installerait sur la box de la maison, j'avais vu qu'il était possible de hacker une neufbox, j'étais partie sur une architecture orientée objet, puis orientée services, mais après plusieurs lectures la tendance serait d'utiliser un système multi-agents (sma, mas(en anglais), et même hmas !). 
+J'avais pensé au départ à un système qui s'installerait sur la box de la maison, j'avais vu qu'il était possible de hacker une neufbox, j'étais parti sur une architecture orientée objet, puis orientée services, mais après plusieurs lectures la tendance serait d'utiliser un système multi-agents (sma, mas(en anglais), et même hmas !). 
 
 # Mais qu'est-ce que c'est ?
 
@@ -16,7 +16,7 @@ avec [Aspecs: an Agent-Oriented Software Process for Engineering Complex Systems
 
 J'ai donc testé Janus, j'en ai profité pour le tester sur [Heroku](https://www.heroku.com/)
 
-Ca donne pour l'instant une petite appli qui crée deux agents et le affiche dans une page web [http://acrange.herokuapp.com/hel
+Ca donne pour l'instant une petite appli qui crée deux agents et les affiche dans une page web [http://acrange.herokuapp.com/hel
 lo](http://acrange.herokuapp.com/hello), en effectuant le lanmet de ces agents dans la page du serveur [Jet
 ty](http://fr.wikipedia.org/wiki/Jetty). ( un squelette Jetty est fourni avec Heroku)
 
@@ -34,7 +34,7 @@ Il semblerait que l'on puisse embarquer des agents Janus sur Android. ça c'est 
 --> Approfondir l'outil Janus 
 j'ai testé un agent janus sur Android ça passe . voir [Test Janus Android](https://github.com/scenaristeur/brange/tree/master/test%20janus%20android) 
 
-Mais  j'ai des soucis  pour activer le reseau : D'après le [tutoriel Janus](http://www.janus-project.org/Networking#OSGi_applications) pour activer le réseau, il faut rajouter un ligne contenant NetworkingKernelAgentFactory... A suivre dans [https://github.com/scenaristeur/brange/wiki/05-Utilisation-de-Janus](https://github.com/scenaristeur/brange/wiki/05-Utilisation-de-Janus) 
+Mais  j'ai des soucis  pour activer le reseau : D'après le [tutoriel Janus](http://www.janus-project.org/Networking#OSGi_applications) pour activer le réseau, il faut rajouter une ligne contenant NetworkingKernelAgentFactory... A suivre dans [https://github.com/scenaristeur/brange/wiki/05-Utilisation-de-Janus](https://github.com/scenaristeur/brange/wiki/05-Utilisation-de-Janus) 
 
 # Qu'est-ce qu'un MAS ou système multi-agent ?
 

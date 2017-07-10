@@ -1,6 +1,3 @@
-# premier ligne
-
-
 # ça serait bien un robot qui range ma chambre... 
 c'est la réponse que m'a retourné mon  fils de huit ans , un jour ou je lui demandait de ranger sa chambre...
 

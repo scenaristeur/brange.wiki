@@ -14,7 +14,7 @@ Possédant parallèlement un téléphone sous [Android](http://www.android.com/)
 Dans l'idéal il suffirait de parler a son téléphone, de lui dire "range les petites voitures". Celui-ci se connecterait au réseau wifi de la maison, transmettrait l'information au robot fabriqué a partir de la carte Arduino elle aussi connectée au wifi et le robot exécuterait la tache.
 
 # Et le robot me direz-vous?
-le robot devra pouvoir se déplacer, trouver les voitures, les attraper , les transporter et les ranger . Chez nous les petites voitures se rangent dans un caisse à petites voitures, une caisse Ikea en plastique qui elle même a sa place dans le placard de la chambre des garçons.
+le robot devra pouvoir se déplacer, trouver les voitures, les attraper , les transporter et les ranger . Chez nous les petites voitures se rangent dans une caisse à petites voitures, une caisse Ikea en plastique qui elle même a sa place dans le placard de la chambre des garçons.
 
 En farfouillant sur internet a la recherche d'un robot idéal, on découvre plusieurs pistes comme le [robot NAO](http://www.aldebaran-robotics.com/fr/), robot de loisirs programmable, un peu cher pour une petite bourse. Alors apparaissent des d'autres pistes comme les [sites "DIY"](https://www.google.fr/search?q=robot+diy) (Do it yourself) ou l'on trouve des tutoriaux pour créer soit même son robot avec souvent la carte Arduino comme base de départ.
 
